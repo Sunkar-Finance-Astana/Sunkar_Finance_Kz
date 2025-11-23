@@ -1,0 +1,1 @@
+Sunkar Finance - static site. Upload all files to GitHub repo root.

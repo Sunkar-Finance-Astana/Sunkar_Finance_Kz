@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunkar Finance — Финансовый консалтинг №1 в Казахстане</title>
+<meta property="og:title" content="Sunkar Finance — Финансовый консалтинг №1 в Казахстане">
+<meta property="og:description" content="Кредиты, ипотека, автокредиты, рефинансирование. Узнайте вероятность одобрения и оставьте заявку.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img src="logo.png" class="logo" alt="Sunkar Finance">
+  <div class="lang-switch">
+    <button id="lang-ru" class="lang-btn active">RU</button>
+    <button id="lang-kz" class="lang-btn">KZ</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1 id="headline">Sunkar Finance — Финансовый консалтинг №1 в Казахстане</h1>
+    <div class="hero-cta">
+      <button class="btn primary" id="openCalc">Узнайте вероятность одобрения</button>
+      <a class="btn" href="agent.html">Станьте агентом</a>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+  <section id="services">
+    <h2 data-ru="Наши услуги" data-kz="Біздің қызметтер">Наши услуги</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Кредиты без залога (наличные)</h3>
+        <p>До 20 млн с подтверждением дохода. До 10 млн без подтверждения дохода. Высокий уровень одобрения.</p>
+        <a href="unsecured.html" class="btn">Подробнее</a>
+      </article>
+      <article class="card">
+        <h3>Кредиты под залог (недвижимость/авто)</h3>
+        <p>Кредиты до 80 млн тенге. Индивидуальный подход.</p>
+        <a href="secured.html" class="btn">Подробнее</a>
+      </article>
+      <article class="card">
+        <h3>Кредиты для ИП и ТОО</h3>
+        <p>До 200 млн тенге. Получите решение за 1 день.</p>
+        <a href="business.html" class="btn">Подробнее</a>
+      </article>
+      <article class="card">
+        <h3>Рефинансирование</h3>
+        <p>Объединение кредитов, уменьшение ежемесячного платежа, до 20 млн тенге.</p>
+        <a href="refinance.html" class="btn">Подробнее</a>
+      </article>
+      <article class="card">
+        <h3>Автокредитование</h3>
+        <p>Работаем со всеми официальными диллерами Казахстана. Оформление под ключ.</p>
+        <a href="auto.html" class="btn">Подробнее</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="facts">
+    <div class="fact">Высокий уровень одобрения</div>
+    <div class="fact">Партнёрская сеть по всему Казахстану</div>
+    <div class="fact">Более 4000 довольных клиентов</div>
+  </section>
+
+  <section id="partners">
+    <h2>Официальные партнёры</h2>
+    <div class="partners-list">
+      <img src="partner_jetcar.png" alt="JetCar">
+      <img src="partner_dossym.png" alt="Dossym">
+      <img src="partner_solva.png" alt="Solva">
+    </div>
+  </section>
+
+  <section id="map">
+    <h2>Наша партнёрская сеть по всему Казахстану</h2>
+    <img src="map-kz.png" alt="Карта Казахстана" class="map">
+  </section>
+
+  <section id="reviews">
+    <h2>Отзывы клиентов</h2>
+    <div class="reviews">
+      <div class="review"><strong>Иманова Салтанат, Астана, 52 года</strong><p>«Sunkar Finance арқылы несие рәсімдеу өте оңай болды. Құжаттар тез қабылданды, қызметкерлері сыпайы әрі білікті.»</p></div>
+      <div class="review"><strong>Серикбаев Ербол, Алматы, 39 лет</strong><p>«Быстро помогли получить нужную сумму, профессионально и честно.»</p></div>
+      <div class="review"><strong>Кирилл Иванов, Атырау</strong><p>«Быстрое решение и отличная поддержка менеджеров.»</p></div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p>Адрес: Астана, ул. Абая 18</p>
+    <p>WhatsApp: <a href="https://wa.me/77052606667" target="_blank">+7 705 260 66 67</a></p>
+    <div class="socials">
+      <a href="https://www.tiktok.com/@sunkar.finance.astana" target="_blank"><img src="tiktok.png" alt="TikTok"></a>
+      <a href="https://www.instagram.com/sunkar.finance.astana" target="_blank"><img src="instagram.png" alt="Instagram"></a>
+      <a href="https://2gis.kz/astana/geo/70000001105774380" target="_blank"><img src="2gis.png" alt="2GIS"></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div>© Sunkar Finance — Астана, Абая 18 — WhatsApp: +7 705 260 66 67</div>
+</footer>
+
+<!-- Calculator modal (quick) -->
+<div id="calcModal" class="modal" aria-hidden="true">
+  <div class="modal-inner">
+    <button id="closeCalc" class="close">×</button>
+    <h3>Узнайте вероятность одобрения</h3>
+    <form id="calcForm">
+      <input name="name" placeholder="ФИО" required>
+      <input name="phone" placeholder="Телефон" required>
+      <input name="city" placeholder="Город" required>
+      <input name="age" type="number" placeholder="Возраст" required>
+      <input name="amount" type="number" placeholder="Желаемая сумма (тг)" required>
+      <select name="hasLoans"><option value="no">Действующие кредиты: Нет</option><option value="yes">Да</option></select>
+      <input name="monthly" type="number" placeholder="Сумма ежемесячных платежей">
+      <input name="income" type="number" placeholder="Официальный доход">
+      <select name="delays"><option value="none">Просрочки: Нет</option><option value="closed">Закрыта недавно</option><option value="30">До 30 дней</option><option value="90">Больше 30 дней</option></select>
+      <select name="pastDelays"><option value="none">Были ли просрочки ранее: Нет</option><option value="90">До 90 дней</option><option value="over90">Больше 90 дней</option></select>
+      <select name="otherDebt"><option value="no">Налог/ломбард: Нет</option><option value="yes">Да</option></select>
+      <select name="service">
+        <option value="general">Общая заявка</option>
+        <option value="noIncome">Кредиты без подтверждения</option>
+        <option value="withIncome">Кредиты с подтверждением</option>
+        <option value="collateral">Кредит под залог</option>
+        <option value="mortgage">Ипотека</option>
+        <option value="business">Кредиты ИП/ТОО</option>
+        <option value="car">Автокредит</option>
+        <option value="refinance">Рефинансирование</option>
+      </select>
+      <div class="modal-actions">
+        <button type="button" id="calcBtn" class="btn primary">Рассчитать</button>
+      </div>
+    </form>
+    <div id="result" style="display:none">
+      <div id="percent">0%</div>
+      <p id="interpret"></p>
+      <a id="sendWA" class="btn" target="_blank">Оставить заявку в WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

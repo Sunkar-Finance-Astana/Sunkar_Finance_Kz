@@ -1,0 +1,29 @@
+
+:root{--blue:#06283D;--gold:#D4A017;--muted:#6b6b6b;--card:#ffffff}
+*{box-sizing:border-box;font-family:Inter,Arial,Helvetica,sans-serif}
+body{margin:0;background:#f6f8fa;color:#111}
+.top{display:flex;align-items:center;gap:12px;padding:12px 20px;background:linear-gradient(90deg,var(--blue),#0b4157);color:#fff}
+.logo{height:56px}
+.lang-switch{margin-left:auto}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,0.12);color:#fff;padding:6px 8px;border-radius:6px;margin-left:6px;cursor:pointer}
+.hero{background:linear-gradient(180deg,var(--blue),#073342);color:#fff;padding:40px 20px;text-align:center}
+.hero h1{font-size:28px;margin:8px 0;color:var(--gold)}
+.container{max-width:1100px;margin:18px auto;padding:0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+.btn{display:inline-block;padding:10px 14px;border-radius:8px;background:#eee;border:0;color:#000;text-decoration:none;cursor:pointer}
+.btn.primary{background:var(--blue);color:#fff}
+.facts{display:flex;gap:12px;flex-wrap:wrap}
+.fact{background:linear-gradient(180deg,#fff,#f7f9fb);padding:12px;border-radius:10px;min-width:180px;text-align:center}
+.partners-list{display:flex;gap:12px;align-items:center}
+.partners-list img{height:56px;object-fit:contain}
+.map{width:100%;border-radius:8px;margin-top:10px}
+.reviews{display:flex;gap:12px;flex-wrap:wrap}
+.review{background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.04);flex:1 1 300px}
+.footer{background:#f2f2f2;padding:20px;text-align:center;margin-top:30px}
+.modal{position:fixed;inset:0;background:rgba(2,6,23,0.5);display:none;align-items:center;justify-content:center;padding:20px}
+.modal[aria-hidden="false"]{display:flex}
+.modal-inner{background:#fff;padding:18px;border-radius:10px;max-width:720px;width:100%;position:relative}
+.close{position:absolute;right:10px;top:8px;background:transparent;border:0;font-size:20px;cursor:pointer}
+.simple-form{display:flex;flex-direction:column;gap:8px;max-width:480px}
+@media(max-width:640px){.hero h1{font-size:20px}.logo{height:48px}}
